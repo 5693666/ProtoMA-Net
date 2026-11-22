@@ -1,2 +1,0 @@
-"""ProtoMA-Net segmentation package."""
-
