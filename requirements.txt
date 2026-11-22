@@ -1,0 +1,14 @@
+torch
+torchvision
+pytorch-lightning>=2.6,<3
+torchmetrics>=1.8
+monai
+omegaconf
+numpy
+scipy
+pillow
+rich
+tensorboard
+timm
+einops
+safetensors

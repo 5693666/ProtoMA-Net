@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/data/
+/weights/
+/runs/
+/lightning_logs/
+/logs/
+/evaluation/
+/predictions/
+/outputs/
+*.ckpt
+*.safetensors
+*.pth
+*.pt
